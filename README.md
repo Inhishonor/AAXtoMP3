@@ -2,6 +2,9 @@
 The purpose of this software is to convert AAX (or AAXC) files to common MP3, M4A, M4B, flac and ogg formats
 through a basic bash script frontend to FFMPEG.
 
+> [!NOTE]
+> This is a fork of [KrumpetPirates work](https://github.com/KrumpetPirate/AAXtoMP3), which is still fantastic and works well. This fork just adds a few improvements.
+
 Audible uses the AAX file format to maintain DRM restrictions on their audio
 books and if you download your book through your library it will be
 stored in this format.
