@@ -282,6 +282,7 @@ if [[ "x$(type -P "$FFPROBE")" == "x" ]]; then
   echo "MacOS:   brew install ffmpeg"
   echo "Ubuntu:  sudo apt-get update; sudo apt-get install ffmpeg libav-tools x264 x265 bc"
   echo "RHEL:    yum install ffmpeg"
+  echo "Fedora:  sudo dnf install ffmpeg-free"
   exit 1
 fi
 
@@ -296,6 +297,7 @@ if [[ "x${container}" == "xmp4" && "x$(type -P mp4art)" == "x" ]]; then
   echo "INSTALL:"
   echo "MacOS:   brew install mp4v2"
   echo "Ubuntu:  sudo apt-get install mp4v2-utils"
+  echo "Fedora/RHEL: sudo dnf install libmp4v2"
 fi
 
 # -----
@@ -308,6 +310,7 @@ if [[ "x${container}" == "xmp4" && "x$(type -P mp4chaps)" == "x" ]]; then
   echo "INSTALL:"
   echo "MacOS:   brew install mp4v2"
   echo "Ubuntu:  sudo apt-get install mp4v2-utils"
+  echo "Fedora/RHEL: sudo dnf install libmp4v2"
 fi
 
 # -----
@@ -320,6 +323,7 @@ if [[ "x$(type -P mediainfo)" == "x" ]]; then
   echo "INSTALL:"
   echo "MacOS:   brew install mediainfo"
   echo "Ubuntu:  sudo apt-get install mediainfo"
+  echo "Fedora/RHEL: sudo dnf install mediainfo"
 fi
 
 # -----
